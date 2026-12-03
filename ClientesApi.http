@@ -1,0 +1,32 @@
+@base = http://localhost:5050
+
+### Crear
+POST {{base}}/api/clientes
+Content-Type: application/json
+
+{
+  "nombre": "Juan Pérez",
+  "documento": "1234567",
+  "email": "juan@correo.com",
+  "telefono": "0981123456"
+}
+
+### Listar
+GET {{base}}/api/clientes
+
+### Obtener uno
+GET {{base}}/api/clientes/1
+
+### Actualizar
+PUT {{base}}/api/clientes/1
+Content-Type: application/json
+
+{
+  "nombre": "Juan Pérez Actualizado",
+  "documento": "1234567",
+  "email": "juan.nuevo@correo.com",
+  "telefono": "0981999999"
+}
+
+### Eliminar
+DELETE {{base}}/api/clientes/1
